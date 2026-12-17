@@ -4,6 +4,7 @@ A web page that guides researchers through setting up a Lark study. At the end t
 one file (e.g. `PILOT1.json`) and send it to the Lark team, who publish it on site 1.
 
 The page runs entirely in the researcher's browser: nothing is uploaded or stored on a server.
+Only the study code is looked up on site 1, to warn when it is already in use.
 Work in progress is kept in the browser (local storage) until they start over. It checks the
 configuration with Lark's own rules and shows a live preview of the questions as they appear in
 Lark.
